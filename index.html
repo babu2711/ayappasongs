@@ -1,0 +1,434 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Ayyappa Bhajans – Lokaveeram &amp; Harivarasanam&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Optional clean font --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #050608;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #f9fafb;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(90deg, #111827, #0f172a);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header h1 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.8;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sidebar {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 260px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 40%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-right: 1px solid #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #020617;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sidebar h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.08em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #9ca3af;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song-list {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song-button {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0.6rem 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 0.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.15rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.15s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song-button span.subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #9ca3af;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song-button.active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(circle at top left, #1d4ed8 0, #020617 60%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 18px rgba(37, 99, 235, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song-button:hover:not(.active) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #020617;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: #111827;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.main {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1.2rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-y: auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song-header {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song-header h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.badge {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0.15rem 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid #4b5563;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #9ca3af;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang-toggle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid #374151;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang-toggle button {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0.35rem 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #9ca3af;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.15s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang-toggle button.active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #1d4ed8;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #f9fafb;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.song-content {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(circle at top left, #111827, #020617 65%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lyrics-block {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.9;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.02rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>white-space: pre-wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>word-break: break-word;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lyrics-block.kannada {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lyrics-block.hidden {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.note {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #9ca3af;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.footer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0.6rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #6b7280;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #020617;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.sidebar {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-right: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-bottom: 1px solid #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.song-list {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>flex-direction: row;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>overflow-x: auto;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding-bottom: 0.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.song-button {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>min-width: 170px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h1&gt;ಶ್ರೀ ಅಯ್ಯಪ್ಪನ ಭಜನೆಗಳು | Ayyappa Bhajans&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;Lokaveeram, Harivarasanam &amp; more in Kannada and English.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="badge"&gt;Swamiye Saranam Ayyappa&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- LEFT: Song List --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;aside class="sidebar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Bhajans&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="song-list"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="song-button active" data-song="lokaveeram"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;ಲೋಕವೀರಂ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="subtitle"&gt;Lokaveeram Mahapujyam&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="song-button" data-song="harivarasanam"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;ಹರಿವರಾಸನಂ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="subtitle"&gt;Harivarasanam Viswamohanam&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="song-button" data-song="other"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;ಇತರೆ ಅಯ್ಯಪ್ಪ ಭಜನೆಗಳು&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="subtitle"&gt;Other Ayyappa Bhajans&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/aside&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- RIGHT: Main Content --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="main"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Song Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="song-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 id="song-title"&gt;ಲೋಕವೀರಂ | Lokaveeram&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="badge"&gt;Kannada &amp; English (Latin)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lang-toggle"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="btn-kannada" class="active"&gt;Kannada&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="btn-english"&gt;English (Latin)&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Song Content Wrapper --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;section class="song-content"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- LOKAVEERAM – KANNADA --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lyrics-block kannada" id="lokaveeram-kn"&gt;</p>
+<p class="p1">ಲೋಕವೀರಂ ಮಹಾಪೂಜ್ಯಂ ಸರ್ವರಕ್ಷಾಕರಂ ವಿಭುಮ್ |</p>
+<p class="p1">ಪಾರ್ವತೀ ಹೃದಯಾನಂದಂ ಶಾಸ್ತಾರಂ ಪ್ರಣಮಾಮ್ಯಹಮ್ ||</p>
+<p class="p2"><br></p>
+<p class="p1">ವಿಪ್ರಪೂಜ್ಯಂ ವಿಶ್ವವಂದ್ಯಂ ವಿಷ್ಣುಶಂಭ್ವೋಃ ಪ್ರಿಯಂ ಸುತಮ್ |</p>
+<p class="p1">ಕ್ಷಿಪ್ರಪ್ರಸಾದನಿರತಂ ಶಾಸ್ತಾರಂ ಪ್ರಣಮಾಮ್ಯಹಮ್ ||</p>
+<p class="p2"><br></p>
+<p class="p1">ಮತ್ತಮಾತಂಗಗಮನಂ ಕಾರುಣ್ಯಾಮೃತಪೂರಿತಮ್ |</p>
+<p class="p1">ಸರ್ವವಿಘ್ನಹರಂ ದೇವಂ ಶಾಸ್ತಾರಂ ಪ್ರಣಮಾಮ್ಯಹಮ್ ||</p>
+<p class="p2"><br></p>
+<p class="p1">ಅಸ್ಮತ್ಕುಲೇಶ್ವರಂ ದೇವಮಸ್ಮಚ್ಛತ್ರು ವಿನಾಶನಮ್ |</p>
+<p class="p1">ಅಸ್ಮದಿಷ್ಟಪ್ರದಾತಾರಂ ಶಾಸ್ತಾರಂ ಪ್ರಣಮಾಮ್ಯಹಮ್ ||</p>
+<p class="p2"><br></p>
+<p class="p1">ಪಾಂಡ್ಯೇಶವಂಶತಿಲಕಂ ಕೇರಲೇ ಕೇಲಿವಿಗ್ರಹಮ್ |</p>
+<p class="p1">ಆರ್ತತ್ರಾಣಪರಂ ದೇವಂ ಶಾಸ್ತಾರಂ ಪ್ರಣಮಾಮ್ಯಹಮ್ ||</p>
+<p class="p2"><br></p>
+<p class="p1">ಪಂಚರತ್ನಾಖ್ಯಮೇತದ್ಯೋ ನಿತ್ಯಂ ಶುದ್ಧಃ ಪಠೇನ್ನರಃ |</p>
+<p class="p1">ತಸ್ಯ ಪ್ರಸನ್ನೋ ಭಗವಾನ್ ಶಾಸ್ತಾ ವಸತಿ ಮಾನಸೇ ||</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- LOKAVEERAM – ENGLISH TRANSLITERATION --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lyrics-block hidden" id="lokaveeram-en"&gt;</p>
+<p class="p1">Lokaveeram mahā pūjyam sarva rakṣākaram vibhum |</p>
+<p class="p1">Pārvatī hṛdayānandam śāstāram praṇamāmyaham ||</p>
+<p class="p2"><br></p>
+<p class="p1">Vipra pūjyam viśva vandyaṁ Viṣṇu-śaṁbhoḥ priyaṁ sutam |</p>
+<p class="p1">Kṣipra prasāda-nirataṁ śāstāram praṇamāmyaham ||</p>
+<p class="p2"><br></p>
+<p class="p1">Matta mātaṅga gamanaṁ kāruṇyāmṛta pūritam |</p>
+<p class="p1">Sarva vighna-haraṁ devaṁ śāstāram praṇamāmyaham ||</p>
+<p class="p2"><br></p>
+<p class="p1">Asmat kuleśvaraṁ devaṁ asmac chatru vināśanam |</p>
+<p class="p1">Asmad iṣṭa-pradātāraṁ śāstāram praṇamāmyaham ||</p>
+<p class="p2"><br></p>
+<p class="p1">Pāṇḍyeśa vaṁśa-tilakaṁ Kerale keli-vigraham |</p>
+<p class="p1">Ārta-trāṇa-paraṁ devaṁ śāstāram praṇamāmyaham ||</p>
+<p class="p2"><br></p>
+<p class="p1">Pañcaratnākhya metad yo nityaṁ śuddhaḥ paṭhen naraḥ |</p>
+<p class="p1">Tasya prasanno bhagavān Śāstā vasati mānase ||</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- HARIVARASANAM – KANNADA (PLACEHOLDER) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lyrics-block kannada hidden" id="harivarasanam-kn"&gt;</p>
+<p class="p1">⚠️ ಇಲ್ಲಿ ನೀವು ಸಂಪೂರ್ಣ ಹರಿವರಾಸನಂ ಹಾಡಿನ ಕನ್ನಡ ಲಿರಿಕ್ಸ್ ಅನ್ನು ಪೇಸ್ಟ್ ಮಾಡಬಹುದು.</p>
+<p class="p2"><br></p>
+<p class="p1">ಉದಾಹರಣೆಯಾಗಿ ಮೊದಲ ಸಾಲು:</p>
+<p class="p1">ಹರಿವರಾಸನಂ ವಿಶ್ವಮೋಹನಮ್ ...</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- HARIVARASANAM – ENGLISH (PLACEHOLDER) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lyrics-block hidden" id="harivarasanam-en"&gt;</p>
+<p class="p1">⚠️ Paste the full Harivarasanam lyrics here in English (either transliteration or translation).</p>
+<p class="p2"><br></p>
+<p class="p1">Example first line (transliteration):</p>
+<p class="p1">Harivarasanam viswamohanam ...</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- OTHER BHAJANS – KANNADA (PLACEHOLDER) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lyrics-block kannada hidden" id="other-kn"&gt;</p>
+<p class="p1">ಇಲ್ಲಿ ನೀವು ಇತರೆ ಅಯ್ಯಪ್ಪ ಭಜನೆಗಳ ಕನ್ನಡ ಲಿರಿಕ್ಸ್ ಸೇರಿಸಬಹುದು.</p>
+<p class="p2"><br></p>
+<p class="p1">ಉದಾಹರಣೆ:</p>
+<p class="p1">1) ಶ್ರೀ ಅಯ್ಯಪ್ಪನ ಮತ್ತೊಂದು ಭಜನೆಯ ಶೀರ್ಷಿಕೆ</p>
+<p class="p1">2) ಇನ್ನೊಂದು ಭಜನೆ...</p>
+<p class="p2"><br></p>
+<p class="p1">ಪ್ರತಿ ಹಾಡಿನ ನಡುವೆ ಒಂದು ಖಾಲಿ ಸಾಲು ಬಿಡಿ.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- OTHER BHAJANS – ENGLISH (PLACEHOLDER) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="lyrics-block hidden" id="other-en"&gt;</p>
+<p class="p1">You can add other Ayyappa bhajans here in English:</p>
+<p class="p2"><br></p>
+<p class="p1">Example:</p>
+<p class="p1">1) Title of another Ayyappa bhajan – English transliteration or meaning.</p>
+<p class="p1">2) Another song...</p>
+<p class="p2"><br></p>
+<p class="p1">Keep each bhajan separated by a blank line.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="note"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Tip: To customize, just edit this HTML file – search for the section title and replace the placeholder text</p>
+<p class="p1"><span class="Apple-converted-space">          </span>with your full lyrics in Kannada and English.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer class="footer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span&gt;Swamiye Saranam Ayyappa&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span&gt;Made with devotion 🕉&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Song switching</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const songButtons = document.querySelectorAll(".song-button");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const songTitle = document.getElementById("song-title");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Mapping song IDs to titles</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const songTitles = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lokaveeram: "ಲೋಕವೀರಂ | Lokaveeram",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>harivarasanam: "ಹರಿವರಾಸನಂ | Harivarasanam",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>other: "ಇತರೆ ಅಯ್ಯಪ್ಪ ಭಜನೆಗಳು | Other Ayyappa Bhajans"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Lyrics blocks</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const blocks = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lokaveeram: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>kn: document.getElementById("lokaveeram-kn"),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>en: document.getElementById("lokaveeram-en")</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>harivarasanam: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>kn: document.getElementById("harivarasanam-kn"),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>en: document.getElementById("harivarasanam-en")</p>
+<p class="p1"><span class="Apple-converted-space">      </span>},</p>
+<p class="p1"><span class="Apple-converted-space">      </span>other: {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>kn: document.getElementById("other-kn"),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>en: document.getElementById("other-en")</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentSong = "lokaveeram";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentLang = "kn"; // "kn" or "en"</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateView() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// Update title</p>
+<p class="p1"><span class="Apple-converted-space">      </span>songTitle.textContent = songTitles[currentSong] || "";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// Hide all blocks</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Object.keys(blocks).forEach(songKey =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Object.values(blocks[songKey]).forEach(el =&gt; el.classList.add("hidden"));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// Show current song + language</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const chosen = blocks[currentSong];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (chosen) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (currentLang === "kn") {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>chosen.kn.classList.remove("hidden");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>chosen.en.classList.remove("hidden");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Song button click</p>
+<p class="p1"><span class="Apple-converted-space">    </span>songButtons.forEach(btn =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>songButtons.forEach(b =&gt; b.classList.remove("active"));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>btn.classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>currentSong = btn.getAttribute("data-song");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>updateView();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Language toggle buttons</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const btnKannada = document.getElementById("btn-kannada");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const btnEnglish = document.getElementById("btn-english");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>btnKannada.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>currentLang = "kn";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btnKannada.classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btnEnglish.classList.remove("active");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>updateView();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>btnEnglish.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>currentLang = "en";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btnEnglish.classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btnKannada.classList.remove("active");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>updateView();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Initial view</p>
+<p class="p1"><span class="Apple-converted-space">    </span>updateView();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
